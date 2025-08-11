@@ -1,10 +1,6 @@
 import React from 'react';
 import Select from "react-select";
 
-
-// import { Parallax } from 'react-scroll-parallax';
-// import { motion } from 'framer-motion';
-
 const ProductCard = (
   {
     product,
